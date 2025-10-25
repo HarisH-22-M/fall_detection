@@ -1,0 +1,5 @@
+opencv-python
+requests
+streamlit>=1.0.0
+
+numpy
